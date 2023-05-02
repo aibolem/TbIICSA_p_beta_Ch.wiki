@@ -12,7 +12,7 @@ baryon minds
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta name="keywords" content="Periumdi© pTAbIe einfa©h elementer">
-<title>₽Å©ширеннА_Я Ппе₽uоДиЧӨ©к_А_Я ₽TbII©$A табли©A℞ Э€лемөнтов Men'de'lёvµ'$</title>
+<title>"₽Å©ширеннА_Я Ппе₽uоДиЧӨ©к_А_Я ₽TbII©$A табли©A℞ Э€лемөнтов Men'de'lёvµ'$"</title>
 
 </head>
 <body>
