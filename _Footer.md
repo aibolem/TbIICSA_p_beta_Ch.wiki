@@ -1,0 +1,1 @@
+[extended-periodic-table-beyond-chemical-elements](https://melodiya-asciidat-p-ch.gitbook.io/extended-periodic-table-beyond-chemical-elements/)
