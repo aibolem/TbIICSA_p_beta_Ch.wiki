@@ -3,6 +3,7 @@ Welcome to the Aibolem TbIICSA wiki!
 
 [gitbook](https://c-omrubousdersunion-ge-r.gitbook.io/einfach-elements-ptabiicsa-aibolem/)
 
+[2 beta](https://melodiya-asciidat-p-ch.gitbook.io/extended-periodic-table-beyond-chemical-elements/)
 Расширенная периодическая ¶₽ таблица ß элементов Men'Де'£evi'$
 
 on вordiginal ФизикА ДиАЛЕКТ нынче внук Коли ПотАновА [₽omAhov] ЭАu ₽oTAble ჼО₽ДЖОМИ _ МинвоДbI$ _ НА₽ЗАН _ пейте на ЗДОРОВЪЕ! ГАРАНТИРОВАННО ₽RuSSiA A. ФЕДЕРАЦИЕЙ ₽О©СuЯR JÅ₽ön 
