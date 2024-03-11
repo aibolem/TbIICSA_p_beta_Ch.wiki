@@ -5,3 +5,9 @@
 2021.01.24 mittwoch 21:10
 
 ლი ბ.
+
+![Optical-film-soundtrack svg](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/aec51793-9be5-4677-a781-e4da4c65de69)
+
+2024.03.11 montag 19:16
+
+ლი ბ.
