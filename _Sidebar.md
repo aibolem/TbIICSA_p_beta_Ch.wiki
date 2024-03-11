@@ -13,7 +13,7 @@
 [&ტ₽тi©Ål film $ტundtrack](https://en.wikipedia.org/wiki/Optical_sound)
 
 [![Optical-film-soundtrack svg](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/aec51793-9be5-4677-a781-e4da4c65de69)
-](https://en.wikipedia.org/wiki/Optical_sound)
+](https://c-omrubousdersunion-ge-r.gitbook.io/einfach-elements-ptabiicsa-aibolem/)
 
 2024.03.11 montag 19:16
 
