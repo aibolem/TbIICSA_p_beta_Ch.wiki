@@ -7,8 +7,8 @@
 ლი ბ.
 
    О₽тი©ljud/<br>
-   _____ß™//<br>
-     <br>/Ø₽тi©ljµД
+   ______ß™//<br>
+   _______/Ø₽тi©ljµД
 
 ![Optical-film-soundtrack svg](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/aec51793-9be5-4677-a781-e4da4c65de69)
 
