@@ -10,7 +10,7 @@
    ______ß™//<br>
    _______/Ø₽тi©ljµД
 
-[&ტ₽тi©Ål film sტundtrack](https://en.wikipedia.org/wiki/Optical_sound)
+[&ტ₽тi©Ål film $ტundtrack](https://en.wikipedia.org/wiki/Optical_sound)
 
 [![Optical-film-soundtrack svg](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/aec51793-9be5-4677-a781-e4da4c65de69)
 ](https://en.wikipedia.org/wiki/Optical_sound)
