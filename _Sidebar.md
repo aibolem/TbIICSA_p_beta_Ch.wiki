@@ -18,3 +18,15 @@
 2024.03.11 montag 19:16
 
 ლი ბ.
+
+[$₽Э€©т℞µჼ
+](https://c-omrubousdersunion-ge-r.gitbook.io/einfach-elements-ptabiicsa-aibolem/)
+
+[![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/f393cc37-1004-42ef-8f5f-2dbdbd88fdef)
+](https://c-omrubousdersunion-ge-r.gitbook.io/einfach-elements-ptabiicsa-aibolem/)
+
+blÅ blAu hörners Corner
+
+[![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/79d7704f-1690-472d-8a36-93113441a3e2)
+](https://aibolem.github.io/periodic-table-1/packages/index.html)
+
