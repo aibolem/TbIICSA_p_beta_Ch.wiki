@@ -22,3 +22,13 @@ The spectral series of hydrogen, on a [logarithmic](https://en.wikipedia.org/wik
 Electron transitions and their resulting wavelengths for hydrogen. Energy levels are not to scale.
 
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/f2429573-3e60-443a-94c7-40b423663ce2)
+
+Energy level diagram of electrons in hydrogen atom
+
+![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/3a940c1b-72c6-4ee2-9e58-7e02db582cdc)
+
+
+https://observablehq.com/@mariodelgadosr/balmer-series-spectral-lines-of-the-hydrogen-atom
+
+![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/1119a39b-1460-43ee-bb4e-29481a141809)
+
