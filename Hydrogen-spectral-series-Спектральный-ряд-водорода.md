@@ -32,4 +32,4 @@ https://observablehq.com/@mariodelgadosr/balmer-series-spectral-lines-of-the-hyd
 
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/1119a39b-1460-43ee-bb4e-29481a141809)
 
-![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/6d169dc0-d626-40e1-906d-7185e55b5a14)
+Arc marks are circular arcs defined by a center point plus angular and radial extents. Arc marks are typically used for radial plots such as pie and donut charts.
