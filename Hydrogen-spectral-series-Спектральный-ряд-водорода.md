@@ -15,7 +15,6 @@ https://en.wikipedia.org/wiki/Hydrogen_spectral_series
 
 The spectral series of hydrogen, on a [logarithmic](https://en.wikipedia.org/wiki/Logarithm) scale
 
-![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/8ad6c0cb-d622-4626-a56b-1296100f4215)
 
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/064797f1-b1f8-457d-94ea-373f1687930e)
 
