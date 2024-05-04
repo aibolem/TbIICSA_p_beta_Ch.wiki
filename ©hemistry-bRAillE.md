@@ -1,3 +1,7 @@
+©hemistry bRAillE
+
+https://github.com/aibolem/AbChemdb/tree/main/chemistry
+
 https://aibolem.github.io/AbChemdb/chemistry/rule04.html
 
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/de2b3104-f2d8-495b-92bb-60ecefd90ede)
