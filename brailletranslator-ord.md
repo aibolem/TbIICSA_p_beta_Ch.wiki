@@ -2,3 +2,4 @@ Som vi vet i Cyrillica, så kallad rysska handskriven små d = g, alltså enligt
 
 https://www.brailletranslator.org/
 
+![✨ braille](https://raw.githubusercontent.com/aibolem/BrailleTermWeb_Austereich/56902610b90cc40d82ce1ffa877cb3cfdbe36f9b/Braille_Patterns/braille.svg)
