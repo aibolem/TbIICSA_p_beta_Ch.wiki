@@ -1,4 +1,5 @@
-Welcome to the TbIICSA_p_beta_Ch wiki!
+[Welcome to the TbIICSA_p_beta_Ch wiki!
+](https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/)
 
 # Extented p TABLE of upp to 400 ©hemicles
 
