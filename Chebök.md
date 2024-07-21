@@ -7,3 +7,10 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/books/KHimija_ehlementov_Uchebno-met
 https://docs.oracle.com/en/cloud/paas/integration-cloud/ftp-adapter/generate-keys-pem-format.html
 
 ![image](https://github.com/user-attachments/assets/ebeea8ae-2d14-4384-8069-6ecf6a29109a)
+
+https://www.youtube.com/watch?v=gRvbdptClKw
+
+![image](https://github.com/user-attachments/assets/f94ea81a-a191-4821-acce-c798dc3423a9)
+
+
+ჼÅ₽pala©hian Mountain Bluegrass Music | Happy Uplifting Instrumental Tunes
