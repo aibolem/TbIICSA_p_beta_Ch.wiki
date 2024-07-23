@@ -1,5 +1,7 @@
 # 325_&&_Bäyond_of_d'ARTZ_WÄTTER_🤽‍♂️🎨 
 
+base: https://github.com/aibolem/periodic-table-1/
+
 REPOШiki: 
 
 https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/
@@ -12,3 +14,5 @@ or how people ignore d'ART MATTER because in tჸe ГССР of "SU" or 'du like 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
 https://github.com/aibolem/TbIICSA_p_beta_Ch/blob/main/books/325_b_ЧОО_©ygned_cpt.png
+
+https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png
