@@ -15,4 +15,6 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
 
 https://github.com/aibolem/TbIICSA_p_beta_Ch/blob/main/books/325_b_ЧОО_©ygned_cpt.png
 
+![image](https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png)
+
 https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png
