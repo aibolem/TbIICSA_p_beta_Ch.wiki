@@ -18,3 +18,7 @@ https://github.com/aibolem/TbIICSA_p_beta_Ch/blob/main/books/325_b_ЧОО_©ygne
 ![image](https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png)
 
 https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_ЧОО_©ygned_cpt.png
+
+https://aibolem.github.io/TbIICSA_p_beta_Ch/d_Arck_mATTER.html
+
+![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/2cf6ee7d-cb01-4441-8deb-87d5e85759af)
