@@ -1,5 +1,8 @@
 # 325_&&_Bäyond_of_d'ARTZ_WÄTTER_🤽‍♂️🎨 on [gitbook:](https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/325-and-beyond/)  https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/325-and-beyond/
 
+![image](https://github.com/user-attachments/assets/4c9fc786-4e6a-45c0-8d7b-05504cfb0203)
+
+
 base: https://github.com/aibolem/periodic-table-1/
 
 REPOШiki: 
