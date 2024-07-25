@@ -45,5 +45,8 @@ ARTICLE on 🅱VLgARIAჼ
 
 ![image](https://github.com/user-attachments/assets/f4f4bcd5-6bf4-4034-befa-2bad83736a9b)
 
+![full-190221_medleev-1021x1024](https://github.com/user-attachments/assets/7d34dd85-d43a-4e9d-b74e-30b59a5ab8e7)
+
+
 
 http://www.math.bas.bg/omi/docs/Periodichna_sistema/A8.htm
