@@ -31,3 +31,19 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/d_Arck_mATTER.html
 
 https://scientificrussia.ru/articles/kak-vselennaya-sozdaet-elementy
 
+http://nuclphys.sinp.msu.ru/index.html
+
+![image](https://github.com/user-attachments/assets/856bec30-ccec-4fb4-887c-d34f2d999670)
+
+
+http://nuclphys.sinp.msu.ru/shn/shn06n.htm
+
+![image](https://github.com/user-attachments/assets/d6c3a3ed-e62c-4412-bce6-76bee182ee66)
+![image](https://github.com/user-attachments/assets/b996ca49-4599-4a61-9979-da2c3554a6cc)
+
+ARTICLE on 🅱VLgARIAჼ
+
+![image](https://github.com/user-attachments/assets/f4f4bcd5-6bf4-4034-befa-2bad83736a9b)
+
+
+http://www.math.bas.bg/omi/docs/Periodichna_sistema/A8.htm
