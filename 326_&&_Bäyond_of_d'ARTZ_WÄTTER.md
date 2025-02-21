@@ -1,4 +1,4 @@
-# 325_&&_Bäyond_of_d'ARTZ_WÄTTER_🤽‍♂️🎨 on [gitbook:](https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/325-and-beyond/)  https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/325-and-beyond/
+# 326_&&_Bäyond_of_d'ARTZ_WÄTTER_🤽‍♂️🎨 on [gitbook:](https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/326-and-beyond/)  https://db-comrubo-c-sa-ch-union-oqtavae.gitbook.io/326-and-beyond/
 
 ![image](https://github.com/user-attachments/assets/4c9fc786-4e6a-45c0-8d7b-05504cfb0203)
 
@@ -14,13 +14,13 @@ https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/
 or how people ignore d'ART MATTER because in tჸe ГССР of "SU" or 'du like uns, 🎰 mach dass bessär uns' ШоЛКС ВАgიнÅR senare WV ou ✌W DOLF or gიЛф [gიЛфутбАЛЕТ]
 
 
-https://aibolem.github.io/TbIICSA_p_beta_Ch/1_325_&_beyond.html
+https://aibolem.github.io/TbIICSA_p_beta_Ch/1_326_&_beyond.html
 
-https://github.com/aibolem/TbIICSA_p_beta_Ch/blob/main/books/325_b_ЧОО_©ygned_cpt.png
+https://github.com/aibolem/TbIICSA_p_beta_Ch/blob/main/books/326_b_ЧОО_©ygned_cpt.png
 
-![image](https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png)
+![image](https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/326_b_%D0%A7%D0%9E%D0%9E_%C2%A9ygned_cpt.png)
 
-https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/325_b_ЧОО_©ygned_cpt.png
+https://raw.githubusercontent.com/aibolem/TbIICSA_p_beta_Ch/main/books/326_b_ЧОО_©ygned_cpt.png
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/d_Arck_mATTER.html
 
