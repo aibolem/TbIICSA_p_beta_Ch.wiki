@@ -1,4 +1,4 @@
-https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/
+# [books Chebök იRACLE](https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/books-Cheb%C3%B6k--%E1%83%98RACLE)
 
 [.html [himic table Mende Lёv] book](https://aibolem.github.io/TbIICSA_p_beta_Ch/books/Chemi3Cli/KHimija_ehlementov_Uchebno-metodicheskoe_posobie.html)
 
