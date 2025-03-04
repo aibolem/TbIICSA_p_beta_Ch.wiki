@@ -1,8 +1,17 @@
 https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/
 
+[.html [himic table Mende Lёv] book](https://aibolem.github.io/TbIICSA_p_beta_Ch/books/Chemi3Cli/KHimija_ehlementov_Uchebno-metodicheskoe_posobie.html)
+
 https://aibolem.github.io/TbIICSA_p_beta_Ch/books/KHimija_ehlementov_Uchebno-metodicheskoe_posobie.pdf
 
 ![image](https://github.com/user-attachments/assets/0b0374b4-7e8f-41ff-99a8-f1264fc1b5a3)
+
+.html book need some fixes of formulas afte machine readning, but it ok to translate text part
+
+https://aibolem.github.io/TbIICSA_p_beta_Ch/books/Chemi3Cli/KHimija_ehlementov_Uchebno-metodicheskoe_posobie.html
+
+![image](https://github.com/user-attachments/assets/cfb7c30b-3a03-4d18-8c7a-56d510d5d05f)
+
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/books/02_Kratz_%C2%B5RRu.pdf
 
