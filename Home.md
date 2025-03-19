@@ -9,7 +9,7 @@ https://aibolem.github.io/TbIICSA_p_beta_Ch/
 ![image](https://github.com/aibolem/TbIICSA_p_beta_Ch/assets/102619282/5bd99518-f726-4412-b8b8-469f8e30c9d7)
 
 
-# Ordinary Chem E. P. TAbLE
+# Ordinary Chem. E. P. TAbLE
 
 https://aibolem.github.io/marvel-movie-css-grid/public/index8.html
 
