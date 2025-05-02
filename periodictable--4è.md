@@ -10,3 +10,7 @@ https://periodictable.readthedocs.io/en/latest/genindex.html
 
 ![image](https://github.com/user-attachments/assets/e5dc5ebb-5e3b-42c7-9def-96669d448e9c)
 ![image](https://github.com/user-attachments/assets/4443b65c-9bcd-43da-af36-b17f84fa9265)
+
+https://barionleg.github.io/periodictable/doc/nsfreferences.html
+
+![image](https://github.com/user-attachments/assets/dcf3ed81-abf6-4ee3-b9f4-938358f0776d)
