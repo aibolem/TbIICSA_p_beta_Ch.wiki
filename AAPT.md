@@ -2,7 +2,7 @@
 
 https://aibolem.github.io/TbIICSA_p_beta_Ch/AAPT/index.html
 
-
+![image](https://github.com/user-attachments/assets/88880dea-4db3-43f1-95d1-6f26ab0cedb3)
 
 
 # ЭQвÅRd
