@@ -1,5 +1,4 @@
-Welcome to the periodictable wiki!
-https://github.com/barionleg/periodictable/wiki/
+[Welcome to the periodictable wiki!](https://github.com/barionleg/periodictable/wiki/)
 
 
 https://periodictable.readthedocs.io/en/latest/guide/intro.html
