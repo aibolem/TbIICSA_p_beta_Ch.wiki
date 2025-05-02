@@ -1,0 +1,16 @@
+
+
+
+# ЭQвÅRd
+
+Accessible Audible Periodic Table (AAPT)
+Also created by Independence Science. Works with screen readers, magnification and is high contrast. In addition, you can change it to represent different periodic trends and sonify them
+Note: Independence Science shared that if you need something else, they are happy to consult to make a more customized version to fit your needs!
+
+₾eorgiAჼ [COMPOSA℞d](https://github.com/barionleg/kodbok/wiki/Composunarc)
+
+Tack till Journal: https://independencescience.com/
+
+![image](https://github.com/user-attachments/assets/df0dff30-33eb-49bf-804e-66ec3268f855)
+
+მოკითხვა გიას, თამარას და პაპას ... :)
