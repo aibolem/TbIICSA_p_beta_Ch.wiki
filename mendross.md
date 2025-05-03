@@ -2,6 +2,10 @@
 ](https://github.com/aibolem/mendross/wiki/Home)
 
 # Mendross
+
+see: L:\Clones_github\Mendelian\Mendelian
+
+
 Command line interface mendelian crossing algorithimc tool built with Perl.
 It draws punett sqaure for three types of inheritence patterns: Monohybrid, dihybrid and trihybrid crossing.
 
