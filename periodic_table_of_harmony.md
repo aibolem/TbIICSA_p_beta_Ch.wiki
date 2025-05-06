@@ -27,6 +27,10 @@ on Physic Chemie d'wordginal ₽ycckuü (on translit), so Cyrillic be ₽_Рус
         c4 d e f g a b c2
     }
 
+
+[![image](https://github.com/user-attachments/assets/6f9c13bb-8e26-438d-be74-d79232bc28d6)
+](https://upload.wikimedia.org/score/i/f/ifnvb0nesgw27k9l6t926etv44yfz99/ifnvb0ne.mp3)
+
 ![image](https://github.com/user-attachments/assets/acf90448-b278-4536-8b63-9eb44cc02a9a)
 
 
