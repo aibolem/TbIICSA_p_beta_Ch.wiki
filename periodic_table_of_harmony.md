@@ -37,6 +37,12 @@ https://github.com/aibolem/unicodes/wiki/Unicode_Arrows
 
 Diatonic scale on C. The half steps are E–F (the third to the fourth note) and B–C (the seventh to the recurring first note, often called the eighth note). 
 
+![image](https://github.com/user-attachments/assets/718263f1-42dc-4562-817b-b1407bde26b1)
+
+[₽8iANი®Keyboard ](https://en.wikipedia.org/wiki/Musical_keyboard) i fact show as well as barcode as well genetic seQuencing simple model ... 
+
+ლი ბ.
+
 https://barionleg.github.io/periodic_table_of_harmony/#
 
 выбранно:
