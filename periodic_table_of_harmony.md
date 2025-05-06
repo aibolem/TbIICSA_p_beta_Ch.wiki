@@ -31,8 +31,9 @@ on Physic Chemie d'wordginal ₽ycckuü (on translit), so Cyrillic be ₽_Рус
 [![image](https://github.com/user-attachments/assets/acf90448-b278-4536-8b63-9eb44cc02a9a)
 ](https://upload.wikimedia.org/score/i/f/ifnvb0nesgw27k9l6t926etv44yfz99/ifnvb0ne.mp3)
 
-![image](https://github.com/user-attachments/assets/acf90448-b278-4536-8b63-9eb44cc02a9a)
+[➤](https://upload.wikimedia.org/score/i/f/ifnvb0nesgw27k9l6t926etv44yfz99/ifnvb0ne.mp3)
 
+https://github.com/aibolem/unicodes/wiki/Unicode_Arrows
 
 Diatonic scale on C. The half steps are E–F (the third to the fourth note) and B–C (the seventh to the recurring first note, often called the eighth note). 
 
