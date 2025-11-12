@@ -1,5 +1,7 @@
 [N3OTOTT_ი☧_ИЗОТОП_🐄აა ](https://github.com/aibolem/TbIICSA_p_beta_Ch/wiki/N3OTOTT)
 
+ვეფხები განა ჭაღარა სიბაერიაში ცხოვრობენო ... თელავშიო, ხაშურშიო ... ვაკეშიო ... გაიგეე? ტიგა ტყუილად დაარქვა ჯიგარი ირაკლიე ჯან ...
+
 ON Physic Chemie  d'wÅRdginal Pycckuü (Pucckuü <reversalt> От ии kc'с [ck] иР. ) 
 
 [СРАСИჼ° Институт имени Курчатов](https://hepd.pnpi.spb.ru/)
