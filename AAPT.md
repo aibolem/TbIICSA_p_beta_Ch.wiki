@@ -19,4 +19,8 @@ Tack till Journal: https://independencescience.com/
 
 ![image](https://github.com/user-attachments/assets/df0dff30-33eb-49bf-804e-66ec3268f855)
 
+https://independencescience.com/wp-content/uploads/2020/05/crop-0-0-1059-794-0-aneybertgraphiti2-1024x768.jpg
+
+
+
 მოკითხვა გიას, თამარას და პაპას ... :)
