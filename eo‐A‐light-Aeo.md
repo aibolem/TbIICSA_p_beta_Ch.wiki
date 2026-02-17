@@ -1,6 +1,4 @@
-https://github.com/barionleg//wiki
-
-Welcome to the eo-A-light wiki!
+# [Welcome to the eo-A-light wiki!](https://github.com/barionleg/eo-A-light/wiki/Home)
 
 https://barionleg.github.io/eo-A-light/docs/index.html
 
